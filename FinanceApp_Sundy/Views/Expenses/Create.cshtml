@@ -1,0 +1,22 @@
+﻿@model FinanceApp_Sundy.Models.Expense
+
+<div class="container">
+   <h2>Add Expense</h2>
+    <form asp-action="Create" method="post" style="padding: 20px;">
+       <div>
+            <lable asp-for="Description" class="form-label">Description</lable>
+            <input asp-for="Description" class="form-control"/>
+       </div>
+        <div>
+            <lable asp-for="Amount" class="form-label">Amount</lable>
+            <input asp-for="Amount" class="form-control" />
+        </div>
+        <div>
+            <lable asp-for="Category" class="form-label">Category</lable>
+            <input asp-for="Category" class="form-control" />
+        </div>
+        <div>
+            <button type="submit" class="btn btn-primary">Add Expense</button>
+        </div>
+   </form>
+</div>
